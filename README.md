@@ -1,5 +1,7 @@
 # TranscriptBay Remote MCP Server & Agent Skill
 
+[![TranscriptBay MCP connector](https://glama.ai/mcp/connectors/com.transcriptbay/transcript-bay/badges/score.svg)](https://glama.ai/mcp/connectors/com.transcriptbay/transcript-bay)
+
 Connect **Claude Code**, **Cursor**, **Claude Desktop**, **Codex**, or **Antigravity** to [TranscriptBay](https://transcriptbay.com) for timestamped video transcription, broadcast-ready subtitles (`SRT` / `VTT` / `Markdown` / `JSON`), AI Studio analysis, and bilingual subtitle translation.
 
 - **Website**: [https://transcriptbay.com](https://transcriptbay.com)
