@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.transcriptbay/transcriptbay-mcp",
+  "description": "Remote Streamable HTTP MCP Server for transcribing YouTube, TikTok, Instagram Reels, X & Facebook videos into Markdown, SRT, VTT, JSON & AI summaries.",
+  "repository": {
+    "url": "https://github.com/SunInBeta/transcriptbay-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://transcriptbay.com/api-docs",
+  "remotes": [
+    {
+      "transport_type": "streamable-http",
+      "url": "https://transcriptbay.com/api/mcp",
+      "headers": [
+        {
+          "name": "x-api-key",
+          "description": "TranscriptBay API key (tb_live_...) from https://transcriptbay.com/settings/apikeys",
+          "is_required": true,
+          "is_secret": true
+        }
+      ]
+    }
+  ]
+}
