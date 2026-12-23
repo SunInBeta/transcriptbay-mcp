@@ -1,5 +1,7 @@
 # TranscriptBay Remote MCP Server & Agent Skill
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-suninbeta-transcriptbay-mcp-9130f328/badge.svg)](https://www.tensorblock.co/mcp/servers/github-suninbeta-transcriptbay-mcp-9130f328)
+
 [![TranscriptBay MCP connector](https://glama.ai/mcp/connectors/com.transcriptbay/transcript-bay/badges/score.svg)](https://glama.ai/mcp/connectors/com.transcriptbay/transcript-bay)
 
 Connect **Claude Code**, **Cursor**, **Claude Desktop**, **Codex**, or **Antigravity** to [TranscriptBay](https://transcriptbay.com) for timestamped video transcription, broadcast-ready subtitles (`SRT` / `VTT` / `Markdown` / `JSON`), AI Studio analysis, and bilingual subtitle translation.
